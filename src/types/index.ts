@@ -45,7 +45,7 @@ export interface Completion {
   createdAt: number
 }
 
-export type TaskCompletionChange = 'completed' | 'undone'
+type TaskCompletionChange = 'completed' | 'undone'
 
 export interface TaskCompletionOperationResult {
   success: boolean

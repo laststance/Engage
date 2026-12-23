@@ -42,6 +42,7 @@ const createDailyReminder = (
     launchImageName: null,
     badge: null,
     attachments: [],
+    image: null,
     threadIdentifier: null,
   },
   trigger: {

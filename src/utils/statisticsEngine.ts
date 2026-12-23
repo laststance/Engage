@@ -5,25 +5,25 @@
 import { Task, Completion, Entry, Category, StatsData } from '../types'
 import { getDaysInRange, getCurrentDate } from './dateUtils'
 
-export interface StreakCalculationResult {
+interface StreakCalculationResult {
   currentStreak: number
   longestStreak: number
   streakDates: string[]
 }
 
-export interface CategoryStats {
+interface CategoryStats {
   completed: number
   total: number
   completionRate: number
   averagePerDay: number
 }
 
-export interface WeeklyStats extends StatsData {
+interface WeeklyStats extends StatsData {
   weekStart: string
   weekEnd: string
 }
 
-export interface MonthlyStats extends StatsData {
+interface MonthlyStats extends StatsData {
   monthStart: string
   monthEnd: string
   year: number

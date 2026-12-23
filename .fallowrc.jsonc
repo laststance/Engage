@@ -28,6 +28,8 @@
   "ignoreBinaries": ["eas", "maestro"],
 
   "ignoreDependencies": [
+    // babel-preset-expo loads the JSX transform by name for iOS release bundles.
+    "@babel/plugin-transform-react-jsx",
     "@expo/dom-webview",
     "@expo/metro-runtime",
     "@gluestack-ui/core",

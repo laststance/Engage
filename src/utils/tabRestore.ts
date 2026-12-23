@@ -1,13 +1,13 @@
 import type { AppTab } from '@/src/stores/app-store'
 
 /** What the tab layout should do with the visible route and the persisted tab. */
-export type TabRestoreDecision =
+type TabRestoreDecision =
   | { type: 'pending' }
   | { type: 'replace'; tab: AppTab }
   | { type: 'sync'; tab: AppTab }
   | { type: 'settled' }
 
-export interface TabRestoreInput {
+interface TabRestoreInput {
   hydrationSettled: boolean
   restored: boolean
   visible: AppTab | null
