@@ -8,7 +8,7 @@ import {
   DEFAULT_REMINDER_MINUTE,
 } from '@/src/constants/notifications'
 
-export type NotificationPermissionState =
+type NotificationPermissionState =
   | 'notDetermined'
   | 'denied'
   | 'enabled'

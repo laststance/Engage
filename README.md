@@ -17,7 +17,7 @@ Engage is a React Native habit tracker built with Expo. It focuses on daily task
 ## Requirements
 
 - Node.js 26.13.1
-- pnpm 12.21.0 through Corepack
+- pnpm 12.30.1 through Corepack
 - Xcode 27.1 for iPhone Duo validation and production builds
 - Maestro for E2E testing
 - Expo development and E2E scripts pin Metro to port 8090.
